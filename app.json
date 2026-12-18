@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "网络拓扑",
+    "slug": "nettopo-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0b1220"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "cn.sunjh.nettopo"
+    },
+    "android": {
+      "package": "cn.sunjh.nettopo",
+      "usesPermissions": ["android.permission.INTERNET"]
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
