@@ -4,6 +4,7 @@
     "slug": "nettopo-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "splash": {
       "resizeMode": "contain",
@@ -19,6 +20,8 @@
         "android.permission.INTERNET"
       ]
     },
-    "web": {}
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
   }
 }

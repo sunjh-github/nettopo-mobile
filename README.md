@@ -94,13 +94,13 @@ nettopo-mobile/
 │       ├── NodeDetail.js  # 节点详情弹层
 │       ├── ProbeList.js   # 可用性探测
 │       └── ExitList.js    # 公网出口
-└── assets/                # 图标目录（图标未随仓库推送，见「已知限制」）
+└── assets/icon.png        # 应用图标（占位，建议替换为 1024x1024）
 ```
 
 ## 七、已知限制
 
 - 手机不在 tailnet 内时无法取实时数据；本项目不含公网反代，如需外网访问需另行评估鉴权方案。
-- 仓库未包含应用图标（二进制文件无法通过当前推送接口上传）；Expo 会使用默认图标。如需自定义，在本地 `assets/icon.png` 放 1024×1024 图标并在 `app.json` 的 `expo.icon` 与 `expo.web.favicon` 引用它。
+- `assets/icon.png` 为占位图（深蓝纯色），正式上架前请替换为 1024×1024 图标。
 - 节点分组按名称正则归类，新命名规则外的节点进「其他节点」，可在 `src/config.js` 调整 `GROUP_RULES`。
 - 数据采集时点以接口返回的 `now` / `ts` 为准；指标为只读快照，非实时流。
 
